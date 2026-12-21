@@ -11,7 +11,9 @@
   },
   "dependencies": {
     "react": "^19.3.1",
-    "react-dom": "^19.3.1"
+    "react-dom": "^19.3.1",
+    "react-virtualized": "^10.0.2",
+    "react-virtualized-auto-sizer": "^2.0.4"
   },
   "devDependencies": {
     "@types/node": "^26.6.12",
